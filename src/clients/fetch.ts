@@ -23,6 +23,7 @@ const _fetch = (method: string, path: string, config: ClientConfig, signal?: Abo
 
     return fetch(url, {
         method,
+        headers: config.headers,
         signal: signal
             ? AbortSignal.any([signal, AbortSignal.timeout(config.timeout)])
             : AbortSignal.timeout(config.timeout),
