@@ -39,6 +39,9 @@
             },
             "asset": {
                 "baseUrl": "https://storage.sekai.best/sekai-jp-assets",
+                "headers": {
+                    "user-agent": "Sekai-World/sekai-sonolus-server"
+                },
                 "timeout": 30000
             }
         },
@@ -49,6 +52,9 @@
             },
             "asset": {
                 "baseUrl": "https://storage.sekai.best/sekai-en-assets",
+                "headers": {
+                    "user-agent": "Sekai-World/sekai-sonolus-server"
+                },
                 "timeout": 30000
             }
         },
@@ -59,6 +65,9 @@
             },
             "asset": {
                 "baseUrl": "https://storage.sekai.best/sekai-kr-assets",
+                "headers": {
+                    "user-agent": "Sekai-World/sekai-sonolus-server"
+                },
                 "timeout": 30000
             }
         },
@@ -69,6 +78,9 @@
             },
             "asset": {
                 "baseUrl": "https://storage.sekai.best/sekai-tc-assets",
+                "headers": {
+                    "user-agent": "Sekai-World/sekai-sonolus-server"
+                },
                 "timeout": 30000
             }
         },
@@ -77,8 +89,8 @@
             "timeout": 30000
         },
         "whitelist": {
-            "enabled": true,
-            "threadCount": 5
+            "enabled": false,
+            "threadCount": 1
         }
     }
 }
