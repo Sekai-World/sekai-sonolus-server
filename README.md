@@ -124,6 +124,12 @@ Client base URL.
 
 Examples: `https://sekai-world.github.io/sekai-master-db-diff`, `https://storage.sekai.best/sekai-jp-assets`, `https://i18n-json.sekai.best`.
 
+### `clients.*.headers`
+
+Client request headers, optional.
+
+Examples: `{ "key": "value" }`.
+
 ### `clients.*.timeout`
 
 Client timeout, in milliseconds.
